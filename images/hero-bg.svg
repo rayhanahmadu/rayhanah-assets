@@ -1,0 +1,419 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+<defs>
+  <radialGradient id="bg" cx="70%" cy="40%" r="80%"><stop offset="0" stop-color="#FFE27A"/><stop offset=".55" stop-color="#EFB402"/><stop offset="1" stop-color="#D99A00"/></radialGradient>
+  <radialGradient id="seed" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#5a4f48"/><stop offset=".45" stop-color="#1b1715"/><stop offset="1" stop-color="#050404"/></radialGradient>
+  <radialGradient id="olive" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#8a9a52"/><stop offset=".35" stop-color="#3d4a1f"/><stop offset=".8" stop-color="#1a2009"/><stop offset="1" stop-color="#0d1005"/></radialGradient>
+  <radialGradient id="oliveB" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#6b5a7a"/><stop offset=".35" stop-color="#2a1f33"/><stop offset="1" stop-color="#0a070c"/></radialGradient>
+  <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8fa36a"/><stop offset=".5" stop-color="#55693a"/><stop offset="1" stop-color="#2c3a1c"/></linearGradient>
+  <radialGradient id="shell" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#8a5a32"/><stop offset=".6" stop-color="#4a2c16"/><stop offset="1" stop-color="#22130a"/></radialGradient>
+  <radialGradient id="flesh" cx="45%" cy="40%" r="60%"><stop offset="0" stop-color="#ffffff"/><stop offset=".75" stop-color="#f4eee2"/><stop offset="1" stop-color="#d9ccb4"/></radialGradient>
+  <radialGradient id="milk" cx="40%" cy="35%" r="65%"><stop offset="0" stop-color="#fffdf6"/><stop offset="1" stop-color="#e8dcc2"/></radialGradient>
+  <radialGradient id="gel" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#fff6c8"/><stop offset=".3" stop-color="#f3c44a"/><stop offset=".75" stop-color="#b07812"/><stop offset="1" stop-color="#6e4506"/></radialGradient>
+  <radialGradient id="bokeh"><stop offset="0" stop-color="#ffffff" stop-opacity=".6"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+  <filter id="blur6"><feGaussianBlur stdDeviation="6"/></filter>
+  <filter id="blur2"><feGaussianBlur stdDeviation="2"/></filter>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000" flood-opacity=".28"/></filter>
+  <g id="s"><ellipse rx="9" ry="5.5" fill="url(#seed)"/><path d="M-8 0 L-3 -4 L5 -3 L8 1 L2 4 Z" fill="none" stroke="#000" stroke-opacity=".35" stroke-width=".8"/><ellipse cx="-2" cy="-2" rx="3" ry="1.2" fill="#fff" fill-opacity=".18"/></g>
+  <g id="cap"><ellipse rx="34" ry="20" fill="url(#gel)"/><ellipse cx="-10" cy="-8" rx="14" ry="5" fill="#fff" fill-opacity=".55"/><ellipse cx="12" cy="8" rx="10" ry="3" fill="#fff3b0" fill-opacity=".25"/></g>
+  <g id="lf"><path d="M0 0 C 30 -18, 90 -18, 130 0 C 90 18, 30 18, 0 0 Z" fill="url(#leaf)"/><path d="M4 0 L126 0" stroke="#c7d39f" stroke-opacity=".45" stroke-width="1.5"/></g>
+  <g id="ol"><ellipse rx="30" ry="40" fill="url(#olive)"/><ellipse cx="-10" cy="-16" rx="8" ry="12" fill="#fff" fill-opacity=".22"/></g>
+  <g id="olb"><ellipse rx="28" ry="38" fill="url(#oliveB)"/><ellipse cx="-9" cy="-15" rx="7" ry="11" fill="#fff" fill-opacity=".2"/></g>
+</defs>
+<rect width="1600" height="1000" fill="url(#bg)"/>
+<circle cx="167" cy="752" r="69" fill="url(#bokeh)" opacity=".7"/>
+<circle cx="452" cy="188" r="58" fill="url(#bokeh)" opacity=".4"/>
+<circle cx="569" cy="141" r="21" fill="url(#bokeh)" opacity=".7"/>
+<circle cx="1556" cy="442" r="63" fill="url(#bokeh)" opacity=".5"/>
+<circle cx="1263" cy="405" r="25" fill="url(#bokeh)" opacity=".7"/>
+<circle cx="1371" cy="220" r="37" fill="url(#bokeh)" opacity=".6"/>
+<circle cx="411" cy="112" r="83" fill="url(#bokeh)" opacity=".4"/>
+<circle cx="444" cy="761" r="38" fill="url(#bokeh)" opacity=".7"/>
+<circle cx="510" cy="369" r="49" fill="url(#bokeh)" opacity=".3"/>
+<circle cx="1041" cy="894" r="79" fill="url(#bokeh)" opacity=".5"/>
+<circle cx="487" cy="692" r="36" fill="url(#bokeh)" opacity=".6"/>
+<circle cx="1238" cy="681" r="27" fill="url(#bokeh)" opacity=".5"/>
+<circle cx="346" cy="269" r="64" fill="url(#bokeh)" opacity=".8"/>
+<circle cx="835" cy="265" r="23" fill="url(#bokeh)" opacity=".6"/>
+<circle cx="582" cy="905" r="35" fill="url(#bokeh)" opacity=".7"/>
+<circle cx="221" cy="510" r="21" fill="url(#bokeh)" opacity=".4"/>
+<circle cx="1125" cy="332" r="46" fill="url(#bokeh)" opacity=".5"/>
+<circle cx="514" cy="64" r="72" fill="url(#bokeh)" opacity=".8"/>
+<circle cx="659" cy="962" r="23" fill="url(#bokeh)" opacity=".6"/>
+<circle cx="1287" cy="157" r="38" fill="url(#bokeh)" opacity=".3"/>
+<circle cx="143" cy="617" r="32" fill="url(#bokeh)" opacity=".7"/>
+<circle cx="975" cy="829" r="65" fill="url(#bokeh)" opacity=".7"/>
+<circle cx="57" cy="840" r="56" fill="url(#bokeh)" opacity=".7"/>
+<circle cx="1391" cy="309" r="86" fill="url(#bokeh)" opacity=".4"/>
+<circle cx="313" cy="738" r="55" fill="url(#bokeh)" opacity=".3"/>
+<circle cx="977" cy="64" r="84" fill="url(#bokeh)" opacity=".7"/>
+<!-- golden oil wave -->
+<path d="M0 800 C 300 720, 520 900, 820 820 S 1350 700, 1600 780 L1600 1000 L0 1000 Z" fill="#ffffff" opacity=".28" filter="url(#blur6)"/>
+<path d="M0 860 C 350 800, 600 950, 900 880 S 1400 790, 1600 850" fill="none" stroke="#ffffff" stroke-opacity=".55" stroke-width="3"/>
+
+<!-- olive branch (top right) -->
+<g transform="translate(1180 60) rotate(18)" filter="url(#shadow)">
+  <path d="M-40 0 C 100 30, 250 60, 460 40" stroke="#4a3a22" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <use href="#lf" transform="translate(30 10) rotate(-35)"/>
+  <use href="#lf" transform="translate(70 18) rotate(40)"/>
+  <use href="#lf" transform="translate(150 35) rotate(-28)"/>
+  <use href="#lf" transform="translate(200 45) rotate(48)"/>
+  <use href="#lf" transform="translate(290 52) rotate(-20) scale(.9)"/>
+  <use href="#lf" transform="translate(360 48) rotate(35) scale(.85)"/>
+  <use href="#ol" transform="translate(110 85) rotate(-15)"/>
+  <use href="#olb" transform="translate(170 110) rotate(10)"/>
+  <use href="#ol" transform="translate(250 100) rotate(-8) scale(.95)"/>
+  <use href="#olb" transform="translate(330 95) rotate(14) scale(.9)"/>
+</g>
+<!-- loose olives -->
+<use href="#ol" transform="translate(1440 620) rotate(30) scale(1.1)" filter="url(#shadow)"/>
+<use href="#olb" transform="translate(1520 690) rotate(-20)" filter="url(#shadow)"/>
+
+<!-- coconut halves (bottom left) -->
+<g transform="translate(140 950)" filter="url(#shadow)">
+  <circle r="170" fill="url(#shell)"/>
+  <circle r="150" fill="url(#flesh)"/>
+  <circle r="118" fill="#f0e6d2"/>
+  <circle r="112" fill="url(#milk)"/>
+  <ellipse cx="-40" cy="-45" rx="40" ry="16" fill="#fff" opacity=".7" transform="rotate(-30)"/>
+</g>
+<g transform="translate(420 1020) rotate(-15)" filter="url(#shadow)">
+  <ellipse rx="140" ry="110" fill="url(#shell)"/>
+  <ellipse rx="122" ry="94" fill="url(#flesh)"/>
+  <ellipse rx="96" ry="72" fill="#efe3cc"/>
+  <ellipse cx="-30" cy="-25" rx="30" ry="10" fill="#fff" opacity=".6" transform="rotate(-20)"/>
+</g>
+<!-- coconut chunks -->
+<path d="M600 900 l40 -20 l30 30 l-20 35 l-45 -8 z" fill="#f5efe2" stroke="#5a3a1e" stroke-width="6" filter="url(#shadow)"/>
+
+<!-- black seed pile (top left) -->
+<ellipse cx="180" cy="170" rx="170" ry="90" fill="#7a4a00" opacity=".25" filter="url(#blur6)"/>
+<use href="#s" transform="translate(130 167) rotate(45)"/>
+<use href="#s" transform="translate(64 172) rotate(96)"/>
+<use href="#s" transform="translate(91 162) rotate(136)"/>
+<use href="#s" transform="translate(99 164) rotate(84)"/>
+<use href="#s" transform="translate(86 134) rotate(123)"/>
+<use href="#s" transform="translate(303 205) rotate(85)"/>
+<use href="#s" transform="translate(203 231) rotate(66)"/>
+<use href="#s" transform="translate(281 181) rotate(56)"/>
+<use href="#s" transform="translate(78 236) rotate(146)"/>
+<use href="#s" transform="translate(77 208) rotate(48)"/>
+<use href="#s" transform="translate(169 162) rotate(163)"/>
+<use href="#s" transform="translate(131 204) rotate(177)"/>
+<use href="#s" transform="translate(171 158) rotate(88)"/>
+<use href="#s" transform="translate(68 137) rotate(123)"/>
+<use href="#s" transform="translate(266 187) rotate(96)"/>
+<use href="#s" transform="translate(281 214) rotate(156)"/>
+<use href="#s" transform="translate(114 140) rotate(81)"/>
+<use href="#s" transform="translate(236 210) rotate(49)"/>
+<use href="#s" transform="translate(302 145) rotate(58)"/>
+<use href="#s" transform="translate(283 196) rotate(73)"/>
+<use href="#s" transform="translate(249 182) rotate(141)"/>
+<use href="#s" transform="translate(250 116) rotate(11)"/>
+<use href="#s" transform="translate(144 156) rotate(26)"/>
+<use href="#s" transform="translate(281 177) rotate(107)"/>
+<use href="#s" transform="translate(185 233) rotate(50)"/>
+<use href="#s" transform="translate(96 113) rotate(122)"/>
+<use href="#s" transform="translate(206 149) rotate(86)"/>
+<use href="#s" transform="translate(241 222) rotate(82)"/>
+<use href="#s" transform="translate(154 185) rotate(167)"/>
+<use href="#s" transform="translate(84 192) rotate(132)"/>
+<use href="#s" transform="translate(107 174) rotate(120)"/>
+<use href="#s" transform="translate(96 116) rotate(141)"/>
+<use href="#s" transform="translate(172 97) rotate(136)"/>
+<use href="#s" transform="translate(95 179) rotate(19)"/>
+<use href="#s" transform="translate(270 189) rotate(27)"/>
+<use href="#s" transform="translate(282 97) rotate(139)"/>
+<use href="#s" transform="translate(174 94) rotate(46)"/>
+<use href="#s" transform="translate(244 122) rotate(70)"/>
+<use href="#s" transform="translate(60 96) rotate(63)"/>
+<use href="#s" transform="translate(117 199) rotate(28)"/>
+<use href="#s" transform="translate(62 179) rotate(99)"/>
+<use href="#s" transform="translate(104 116) rotate(57)"/>
+<use href="#s" transform="translate(163 201) rotate(109)"/>
+<use href="#s" transform="translate(303 100) rotate(54)"/>
+<use href="#s" transform="translate(253 135) rotate(100)"/>
+<use href="#s" transform="translate(101 176) rotate(47)"/>
+<use href="#s" transform="translate(288 128) rotate(36)"/>
+<use href="#s" transform="translate(133 182) rotate(148)"/>
+<use href="#s" transform="translate(82 223) rotate(44)"/>
+<use href="#s" transform="translate(63 107) rotate(146)"/>
+<use href="#s" transform="translate(263 175) rotate(43)"/>
+<use href="#s" transform="translate(77 182) rotate(7)"/>
+<use href="#s" transform="translate(308 187) rotate(39)"/>
+<use href="#s" transform="translate(176 91) rotate(37)"/>
+<use href="#s" transform="translate(161 212) rotate(149)"/>
+<use href="#s" transform="translate(146 163) rotate(50)"/>
+<use href="#s" transform="translate(266 211) rotate(141)"/>
+<use href="#s" transform="translate(220 164) rotate(20)"/>
+<use href="#s" transform="translate(188 103) rotate(44)"/>
+<use href="#s" transform="translate(185 105) rotate(42)"/>
+<use href="#s" transform="translate(198 177) rotate(156)"/>
+<use href="#s" transform="translate(278 145) rotate(124)"/>
+<use href="#s" transform="translate(62 125) rotate(65)"/>
+<use href="#s" transform="translate(71 166) rotate(146)"/>
+<use href="#s" transform="translate(239 159) rotate(20)"/>
+<use href="#s" transform="translate(221 106) rotate(85)"/>
+<use href="#s" transform="translate(296 194) rotate(11)"/>
+<use href="#s" transform="translate(190 168) rotate(112)"/>
+<use href="#s" transform="translate(103 169) rotate(141)"/>
+<use href="#s" transform="translate(201 128) rotate(33)"/>
+<use href="#s" transform="translate(192 127) rotate(29)"/>
+<use href="#s" transform="translate(92 215) rotate(116)"/>
+<use href="#s" transform="translate(295 146) rotate(49)"/>
+<use href="#s" transform="translate(197 214) rotate(38)"/>
+<use href="#s" transform="translate(274 119) rotate(105)"/>
+<use href="#s" transform="translate(222 127) rotate(126)"/>
+<use href="#s" transform="translate(82 166) rotate(113)"/>
+<use href="#s" transform="translate(268 229) rotate(1)"/>
+<use href="#s" transform="translate(258 206) rotate(77)"/>
+<use href="#s" transform="translate(98 158) rotate(144)"/>
+<use href="#s" transform="translate(143 137) rotate(174)"/>
+<use href="#s" transform="translate(239 198) rotate(112)"/>
+<use href="#s" transform="translate(282 226) rotate(163)"/>
+<use href="#s" transform="translate(68 92) rotate(107)"/>
+<use href="#s" transform="translate(308 90) rotate(171)"/>
+<use href="#s" transform="translate(183 175) rotate(68)"/>
+<use href="#s" transform="translate(103 194) rotate(99)"/>
+<use href="#s" transform="translate(96 160) rotate(117)"/>
+<use href="#s" transform="translate(185 216) rotate(85)"/>
+<use href="#s" transform="translate(228 136) rotate(140)"/>
+<use href="#s" transform="translate(145 108) rotate(75)"/>
+<use href="#s" transform="translate(92 156) rotate(176)"/>
+<use href="#s" transform="translate(145 223) rotate(52)"/>
+<use href="#s" transform="translate(133 234) rotate(3)"/>
+<use href="#s" transform="translate(182 123) rotate(7)"/>
+<use href="#s" transform="translate(302 206) rotate(105)"/>
+<use href="#s" transform="translate(112 94) rotate(174)"/>
+<use href="#s" transform="translate(89 113) rotate(101)"/>
+<use href="#s" transform="translate(236 155) rotate(137)"/>
+<use href="#s" transform="translate(224 234) rotate(23)"/>
+<use href="#s" transform="translate(115 185) rotate(85)"/>
+<use href="#s" transform="translate(126 119) rotate(64)"/>
+<use href="#s" transform="translate(222 166) rotate(11)"/>
+<use href="#s" transform="translate(112 168) rotate(49)"/>
+<use href="#s" transform="translate(218 201) rotate(132)"/>
+<use href="#s" transform="translate(146 155) rotate(89)"/>
+<use href="#s" transform="translate(182 197) rotate(150)"/>
+<use href="#s" transform="translate(198 107) rotate(19)"/>
+<use href="#s" transform="translate(198 144) rotate(49)"/>
+<use href="#s" transform="translate(120 200) rotate(109)"/>
+<use href="#s" transform="translate(256 147) rotate(19)"/>
+<use href="#s" transform="translate(125 192) rotate(81)"/>
+<use href="#s" transform="translate(204 193) rotate(88)"/>
+<use href="#s" transform="translate(220 95) rotate(71)"/>
+<use href="#s" transform="translate(157 192) rotate(64)"/>
+<use href="#s" transform="translate(199 165) rotate(142)"/>
+<use href="#s" transform="translate(84 124) rotate(173)"/>
+<use href="#s" transform="translate(203 192) rotate(15)"/>
+<use href="#s" transform="translate(254 137) rotate(75)"/>
+<use href="#s" transform="translate(97 220) rotate(112)"/>
+<use href="#s" transform="translate(79 122) rotate(176)"/>
+<use href="#s" transform="translate(265 221) rotate(127)"/>
+<use href="#s" transform="translate(60 219) rotate(12)"/>
+<use href="#s" transform="translate(189 150) rotate(63)"/>
+<use href="#s" transform="translate(265 231) rotate(105)"/>
+<use href="#s" transform="translate(77 160) rotate(109)"/>
+<use href="#s" transform="translate(98 185) rotate(87)"/>
+<use href="#s" transform="translate(177 103) rotate(101)"/>
+<use href="#s" transform="translate(175 158) rotate(127)"/>
+<use href="#s" transform="translate(118 102) rotate(11)"/>
+<use href="#s" transform="translate(291 139) rotate(4)"/>
+<use href="#s" transform="translate(141 171) rotate(146)"/>
+<use href="#s" transform="translate(175 226) rotate(167)"/>
+<use href="#s" transform="translate(198 169) rotate(23)"/>
+<use href="#s" transform="translate(285 122) rotate(155)"/>
+<use href="#s" transform="translate(291 120) rotate(101)"/>
+<use href="#s" transform="translate(247 231) rotate(12)"/>
+<use href="#s" transform="translate(130 190) rotate(178)"/>
+<use href="#s" transform="translate(287 156) rotate(139)"/>
+<use href="#s" transform="translate(305 104) rotate(10)"/>
+<use href="#s" transform="translate(128 144) rotate(106)"/>
+<use href="#s" transform="translate(254 205) rotate(171)"/>
+<use href="#s" transform="translate(170 104) rotate(47)"/>
+<use href="#s" transform="translate(62 175) rotate(169)"/>
+<use href="#s" transform="translate(279 231) rotate(126)"/>
+<use href="#s" transform="translate(93 237) rotate(104)"/>
+<use href="#s" transform="translate(206 128) rotate(158)"/>
+<use href="#s" transform="translate(242 133) rotate(49)"/>
+<use href="#s" transform="translate(75 202) rotate(92)"/>
+<use href="#s" transform="translate(226 181) rotate(106)"/>
+<use href="#s" transform="translate(193 178) rotate(179)"/>
+<use href="#s" transform="translate(176 187) rotate(141)"/>
+<use href="#s" transform="translate(73 91) rotate(33)"/>
+<use href="#s" transform="translate(171 101) rotate(153)"/>
+<use href="#s" transform="translate(305 234) rotate(22)"/>
+<use href="#s" transform="translate(185 139) rotate(19)"/>
+<use href="#s" transform="translate(201 122) rotate(59)"/>
+<use href="#s" transform="translate(159 137) rotate(160)"/>
+<use href="#s" transform="translate(228 204) rotate(121)"/>
+<use href="#s" transform="translate(79 111) rotate(113)"/>
+<use href="#s" transform="translate(209 172) rotate(108)"/>
+<use href="#s" transform="translate(245 161) rotate(149)"/>
+<use href="#s" transform="translate(172 195) rotate(120)"/>
+<use href="#s" transform="translate(187 179) rotate(122)"/>
+<use href="#s" transform="translate(273 93) rotate(105)"/>
+<use href="#s" transform="translate(98 115) rotate(60)"/>
+<use href="#s" transform="translate(79 124) rotate(117)"/>
+<use href="#s" transform="translate(143 119) rotate(56)"/>
+<use href="#s" transform="translate(137 180) rotate(36)"/>
+<use href="#s" transform="translate(214 207) rotate(101)"/>
+<use href="#s" transform="translate(502 416) rotate(30) scale(.8)" opacity=".8"/>
+<use href="#s" transform="translate(1246 239) rotate(8) scale(.8)" opacity=".8"/>
+<use href="#s" transform="translate(768 598) rotate(149) scale(.8)" opacity=".9"/>
+<use href="#s" transform="translate(1546 598) rotate(58) scale(.8)" opacity=".7"/>
+<use href="#s" transform="translate(253 843) rotate(156) scale(.9)" opacity=".6"/>
+<use href="#s" transform="translate(14 816) rotate(9) scale(.7)" opacity=".7"/>
+<use href="#s" transform="translate(1136 321) rotate(161) scale(.8)" opacity=".6"/>
+<use href="#s" transform="translate(391 583) rotate(3) scale(.9)" opacity=".6"/>
+<use href="#s" transform="translate(711 480) rotate(38) scale(.8)" opacity=".6"/>
+<use href="#s" transform="translate(458 296) rotate(59) scale(.9)" opacity=".6"/>
+<use href="#s" transform="translate(438 889) rotate(85) scale(.8)" opacity=".6"/>
+<use href="#s" transform="translate(373 650) rotate(48) scale(.7)" opacity=".8"/>
+<use href="#s" transform="translate(455 212) rotate(123) scale(.7)" opacity=".7"/>
+<use href="#s" transform="translate(928 999) rotate(96) scale(.8)" opacity=".8"/>
+<use href="#s" transform="translate(1513 181) rotate(148) scale(.9)" opacity=".9"/>
+<use href="#s" transform="translate(681 107) rotate(129) scale(.7)" opacity=".8"/>
+<use href="#s" transform="translate(1387 300) rotate(111) scale(.8)" opacity=".8"/>
+<use href="#s" transform="translate(1560 135) rotate(54) scale(.8)" opacity=".6"/>
+<use href="#s" transform="translate(229 827) rotate(157) scale(.8)" opacity=".8"/>
+<use href="#s" transform="translate(246 702) rotate(46) scale(.8)" opacity=".9"/>
+<use href="#s" transform="translate(517 958) rotate(70) scale(.7)" opacity=".6"/>
+<use href="#s" transform="translate(1552 110) rotate(17) scale(.8)" opacity=".9"/>
+<use href="#s" transform="translate(227 305) rotate(142) scale(.7)" opacity=".8"/>
+<use href="#s" transform="translate(702 722) rotate(133) scale(.8)" opacity=".7"/>
+<use href="#s" transform="translate(1173 769) rotate(96) scale(.9)" opacity=".7"/>
+<use href="#s" transform="translate(1543 613) rotate(30) scale(.9)" opacity=".8"/>
+<use href="#s" transform="translate(546 720) rotate(129) scale(.8)" opacity=".7"/>
+<use href="#s" transform="translate(1552 553) rotate(127) scale(.8)" opacity=".8"/>
+<use href="#s" transform="translate(184 704) rotate(5) scale(.7)" opacity=".9"/>
+<use href="#s" transform="translate(961 859) rotate(53) scale(.8)" opacity=".8"/>
+<use href="#s" transform="translate(1315 480) rotate(118) scale(.8)" opacity=".6"/>
+<use href="#s" transform="translate(738 392) rotate(74) scale(.8)" opacity=".8"/>
+<use href="#s" transform="translate(1211 425) rotate(78) scale(.7)" opacity=".6"/>
+<use href="#s" transform="translate(464 961) rotate(166) scale(.7)" opacity=".7"/>
+<use href="#s" transform="translate(807 948) rotate(53) scale(.7)" opacity=".7"/>
+<use href="#s" transform="translate(308 889) rotate(51) scale(.8)" opacity=".9"/>
+<use href="#s" transform="translate(736 557) rotate(49) scale(.7)" opacity=".9"/>
+<use href="#s" transform="translate(1378 253) rotate(113) scale(.7)" opacity=".8"/>
+<use href="#s" transform="translate(1587 490) rotate(157) scale(.9)" opacity=".9"/>
+<use href="#s" transform="translate(830 637) rotate(91) scale(.9)" opacity=".9"/>
+<use href="#s" transform="translate(525 927) rotate(133) scale(.8)" opacity=".8"/>
+<use href="#s" transform="translate(117 714) rotate(13) scale(.8)" opacity=".9"/>
+<use href="#s" transform="translate(126 592) rotate(107) scale(.7)" opacity=".8"/>
+<use href="#s" transform="translate(583 436) rotate(166) scale(.9)" opacity=".9"/>
+<use href="#s" transform="translate(691 671) rotate(65) scale(.8)" opacity=".6"/>
+<use href="#s" transform="translate(1065 408) rotate(101) scale(.8)" opacity=".6"/>
+<use href="#s" transform="translate(1154 219) rotate(78) scale(.7)" opacity=".9"/>
+<use href="#s" transform="translate(502 140) rotate(134) scale(.7)" opacity=".8"/>
+<use href="#s" transform="translate(900 63) rotate(93) scale(.8)" opacity=".9"/>
+<use href="#s" transform="translate(468 439) rotate(132) scale(.8)" opacity=".6"/>
+<use href="#s" transform="translate(406 213) rotate(38) scale(.8)" opacity=".6"/>
+<use href="#s" transform="translate(867 163) rotate(109) scale(.9)" opacity=".9"/>
+<use href="#s" transform="translate(958 762) rotate(83) scale(.7)" opacity=".6"/>
+<use href="#s" transform="translate(1571 690) rotate(161) scale(.7)" opacity=".9"/>
+<use href="#s" transform="translate(1463 93) rotate(54) scale(.7)" opacity=".6"/>
+<use href="#s" transform="translate(29 239) rotate(3) scale(.8)" opacity=".7"/>
+<use href="#s" transform="translate(4 166) rotate(30) scale(.8)" opacity=".9"/>
+<use href="#s" transform="translate(169 205) rotate(174) scale(.7)" opacity=".6"/>
+<use href="#s" transform="translate(669 865) rotate(70) scale(.7)" opacity=".6"/>
+<use href="#s" transform="translate(1230 784) rotate(119) scale(.8)" opacity=".6"/>
+<use href="#s" transform="translate(749 318) rotate(138) scale(.7)" opacity=".8"/>
+<use href="#s" transform="translate(389 205) rotate(2) scale(.8)" opacity=".9"/>
+<use href="#s" transform="translate(1159 637) rotate(38) scale(.7)" opacity=".9"/>
+<use href="#s" transform="translate(694 478) rotate(34) scale(.9)" opacity=".9"/>
+<use href="#s" transform="translate(573 967) rotate(174) scale(.7)" opacity=".8"/>
+<use href="#s" transform="translate(152 323) rotate(113) scale(.9)" opacity=".9"/>
+<use href="#s" transform="translate(967 67) rotate(26) scale(.9)" opacity=".6"/>
+<use href="#s" transform="translate(1573 164) rotate(34) scale(.7)" opacity=".9"/>
+<use href="#s" transform="translate(1005 261) rotate(127) scale(.9)" opacity=".9"/>
+<use href="#s" transform="translate(325 974) rotate(77) scale(.8)" opacity=".7"/>
+<use href="#s" transform="translate(1134 872) rotate(83) scale(.9)" opacity=".9"/>
+<use href="#s" transform="translate(1446 950) rotate(57) scale(.7)" opacity=".7"/>
+<use href="#s" transform="translate(970 701) rotate(153) scale(.9)" opacity=".6"/>
+<use href="#s" transform="translate(1433 292) rotate(69) scale(.7)" opacity=".9"/>
+<use href="#s" transform="translate(625 333) rotate(102) scale(.8)" opacity=".8"/>
+<use href="#s" transform="translate(829 12) rotate(169) scale(.8)" opacity=".9"/>
+<use href="#s" transform="translate(1335 579) rotate(156) scale(.8)" opacity=".7"/>
+<use href="#s" transform="translate(1492 622) rotate(68) scale(.7)" opacity=".7"/>
+<use href="#s" transform="translate(795 263) rotate(107) scale(.7)" opacity=".9"/>
+<use href="#s" transform="translate(922 490) rotate(161) scale(.7)" opacity=".8"/>
+<use href="#s" transform="translate(705 899) rotate(3) scale(.8)" opacity=".7"/>
+<use href="#s" transform="translate(201 527) rotate(118) scale(.7)" opacity=".6"/>
+<use href="#s" transform="translate(36 502) rotate(46) scale(.8)" opacity=".7"/>
+<use href="#s" transform="translate(1079 377) rotate(129) scale(.7)" opacity=".8"/>
+<use href="#s" transform="translate(1547 507) rotate(55) scale(.9)" opacity=".9"/>
+<use href="#s" transform="translate(566 548) rotate(130) scale(.9)" opacity=".6"/>
+<use href="#s" transform="translate(991 376) rotate(82) scale(.8)" opacity=".6"/>
+<use href="#s" transform="translate(1125 21) rotate(87) scale(.9)" opacity=".7"/>
+<use href="#s" transform="translate(253 103) rotate(19) scale(.7)" opacity=".6"/>
+<use href="#s" transform="translate(241 881) rotate(61) scale(.8)" opacity=".6"/>
+<use href="#s" transform="translate(717 943) rotate(95)"/>
+<use href="#s" transform="translate(758 935) rotate(62)"/>
+<use href="#s" transform="translate(821 952) rotate(132)"/>
+<use href="#s" transform="translate(815 941) rotate(90)"/>
+<use href="#s" transform="translate(791 927) rotate(112)"/>
+<use href="#s" transform="translate(741 881) rotate(101)"/>
+<use href="#s" transform="translate(765 904) rotate(103)"/>
+<use href="#s" transform="translate(742 977) rotate(25)"/>
+<use href="#s" transform="translate(762 947) rotate(78)"/>
+<use href="#s" transform="translate(902 985) rotate(84)"/>
+<use href="#s" transform="translate(758 962) rotate(54)"/>
+<use href="#s" transform="translate(712 970) rotate(58)"/>
+<use href="#s" transform="translate(859 942) rotate(61)"/>
+<use href="#s" transform="translate(875 914) rotate(160)"/>
+<use href="#s" transform="translate(922 895) rotate(3)"/>
+<use href="#s" transform="translate(749 906) rotate(163)"/>
+<use href="#s" transform="translate(808 911) rotate(135)"/>
+<use href="#s" transform="translate(908 909) rotate(99)"/>
+<use href="#s" transform="translate(708 974) rotate(160)"/>
+<use href="#s" transform="translate(932 880) rotate(38)"/>
+<use href="#s" transform="translate(867 940) rotate(27)"/>
+<use href="#s" transform="translate(931 938) rotate(70)"/>
+<use href="#s" transform="translate(802 928) rotate(124)"/>
+<use href="#s" transform="translate(805 909) rotate(86)"/>
+<use href="#s" transform="translate(744 919) rotate(148)"/>
+<use href="#s" transform="translate(856 895) rotate(85)"/>
+<use href="#s" transform="translate(933 893) rotate(12)"/>
+<use href="#s" transform="translate(901 933) rotate(41)"/>
+<use href="#s" transform="translate(950 889) rotate(67)"/>
+<use href="#s" transform="translate(805 948) rotate(22)"/>
+<use href="#s" transform="translate(757 915) rotate(98)"/>
+<use href="#s" transform="translate(923 974) rotate(107)"/>
+<use href="#s" transform="translate(839 985) rotate(132)"/>
+<use href="#s" transform="translate(785 899) rotate(62)"/>
+<use href="#s" transform="translate(736 936) rotate(111)"/>
+<use href="#s" transform="translate(702 959) rotate(153)"/>
+<use href="#s" transform="translate(926 890) rotate(143)"/>
+<use href="#s" transform="translate(803 892) rotate(12)"/>
+<use href="#s" transform="translate(790 911) rotate(145)"/>
+<use href="#s" transform="translate(702 925) rotate(99)"/>
+<use href="#s" transform="translate(882 936) rotate(132)"/>
+<use href="#s" transform="translate(866 944) rotate(16)"/>
+<use href="#s" transform="translate(713 905) rotate(126)"/>
+<use href="#s" transform="translate(924 901) rotate(56)"/>
+<use href="#s" transform="translate(870 910) rotate(59)"/>
+<use href="#s" transform="translate(875 974) rotate(47)"/>
+<use href="#s" transform="translate(857 966) rotate(57)"/>
+<use href="#s" transform="translate(886 973) rotate(29)"/>
+<use href="#s" transform="translate(895 912) rotate(6)"/>
+<use href="#s" transform="translate(759 921) rotate(79)"/>
+<use href="#s" transform="translate(858 913) rotate(140)"/>
+<use href="#s" transform="translate(859 976) rotate(137)"/>
+<use href="#s" transform="translate(735 978) rotate(135)"/>
+<use href="#s" transform="translate(945 921) rotate(1)"/>
+<use href="#s" transform="translate(841 956) rotate(23)"/>
+<use href="#s" transform="translate(916 955) rotate(3)"/>
+<use href="#s" transform="translate(758 908) rotate(101)"/>
+<use href="#s" transform="translate(788 945) rotate(133)"/>
+<use href="#s" transform="translate(809 986) rotate(133)"/>
+<use href="#s" transform="translate(846 951) rotate(139)"/>
+<!-- softgels -->
+<use href="#cap" transform="translate(980 900) rotate(-20)" filter="url(#shadow)"/>
+<use href="#cap" transform="translate(1060 930) rotate(25) scale(.9)" filter="url(#shadow)"/>
+<use href="#cap" transform="translate(1150 895) rotate(-5) scale(1.05)" filter="url(#shadow)"/>
+<use href="#cap" transform="translate(380 260) rotate(30) scale(.8)" filter="url(#shadow)"/>
+<use href="#cap" transform="translate(1300 420) rotate(-35) scale(.75)" opacity=".85" filter="url(#shadow)"/>
+<!-- oil drops -->
+<path d="M820 120 C 820 120, 800 150, 800 165 a20 20 0 0 0 40 0 C 840 150, 820 120, 820 120 Z" fill="url(#gel)" opacity=".8"/>
+<path d="M1050 260 C 1050 260, 1036 282, 1036 292 a14 14 0 0 0 28 0 C 1064 282, 1050 260, 1050 260 Z" fill="url(#gel)" opacity=".7"/>
+</svg>
